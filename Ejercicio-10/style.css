@@ -1,0 +1,21 @@
+* {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 50px;
+}
+
+
+    .haciendo {
+        color: orange;
+    }
+
+    .hecha {
+        color: green;
+    }
+
+    #pendiente {
+        color: blue;
+    }
+
+    #cancelada {
+        color: red;
+    }

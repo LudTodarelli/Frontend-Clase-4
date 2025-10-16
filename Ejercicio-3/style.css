@@ -1,0 +1,35 @@
+h1 {
+    font-size: 120px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#publicacion {
+    color: gray;
+    font-family: "open sans";
+}
+
+#link {
+    color:aqua;
+    text-decoration: none;
+}
+
+#italica {
+    font-style: italic;
+}
+
+#negrita {
+    font-weight: bold;
+}
+
+#tercero {
+    font-style: italic;
+    font-family: "oswald";
+}
+
+.negrita {
+    font-weight: bold;
+}
+
+.italica {
+    font-style: italic;
+}

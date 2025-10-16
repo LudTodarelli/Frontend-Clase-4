@@ -1,0 +1,28 @@
+h1 {
+    font-size: 120px;
+    font-family: "montserrat";
+    font-weight: 800;
+
+}
+
+p {
+    font-size: 48px;
+    font-family: "montserrat";
+    font-weight: 600;
+}
+
+#nombre {
+    color:aqua;
+}
+
+#profesion {
+    color:blueviolet;
+}
+
+#estudio{
+    color:cadetblue;
+}
+
+#juegos {
+    color:blue
+}

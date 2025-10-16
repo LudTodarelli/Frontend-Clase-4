@@ -1,0 +1,84 @@
+* {
+    font-family: "roboto";
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 40px;
+    
+}
+
+
+
+#A {
+        background-color: #211e06; 
+        color: white;
+    }
+
+
+#B {
+        background-color: #334d24; 
+        color: white;
+    }
+
+#C {
+        background-color: #cb7740; 
+    }
+
+#D {
+        background-color: #d6c36f; 
+    }
+
+#E {
+        background-color: #e8e8c9; 
+    }
+
+#F {
+        background-color: rgb(234, 199, 68); 
+    }
+
+#G {
+        background-color: rgb(227, 224, 111);
+    }
+
+#H {
+        background-color: rgb(20, 23, 133);
+        color: white; 
+    }
+
+#I {
+        background-color: rgb(82, 86, 196); 
+    }
+
+#J {
+        background-color: rgb(228, 181, 237); 
+    }
+
+
+#K {
+        background-color: hsl(247, 46%, 81%); 
+    }
+
+
+#L {
+        background-color: hsl(187, 64%, 47%); 
+    }
+
+
+#M {
+        background-color: hsl(161, 49%, 66%); 
+    }
+
+
+
+#N {
+        background-color: hsl(60, 46%, 82%); 
+    }
+
+
+#O {
+        background-color: hsl(54, 33%, 90%); 
+    }
